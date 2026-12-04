@@ -8,7 +8,7 @@ public class SkyRibbonSeal implements PackageSeal {
 			throw new NullPointerException();
 		}
 		
-		return "☁" + label + "☁"; // sky label + label name
+		return "☁ " + label + " ☁"; // sky label + label name
 	}
 
 	@Override

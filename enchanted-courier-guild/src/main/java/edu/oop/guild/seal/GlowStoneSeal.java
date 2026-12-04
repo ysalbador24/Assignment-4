@@ -8,7 +8,7 @@ public class GlowStoneSeal implements PackageSeal {
 			throw new NullPointerException();
 		}
 		
-		return "◆" + label + "◆";
+		return "◆ " + label + " ◆";
 	}
 
 	@Override
