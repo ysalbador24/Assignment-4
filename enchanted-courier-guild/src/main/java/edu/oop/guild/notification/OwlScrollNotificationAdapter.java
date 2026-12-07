@@ -6,7 +6,7 @@ import edu.oop.guild.model.DeliveryPlan;
 
 public class OwlScrollNotificationAdapter implements NotificationChannel { // extract realm and message from DeliveryPlan
 
-	private LegacyOwlScroll legacyOwlScroll;
+	private final LegacyOwlScroll legacyOwlScroll;
 	
 	public OwlScrollNotificationAdapter(LegacyOwlScroll legacyOwlScroll) {
 		if (legacyOwlScroll == null) {
