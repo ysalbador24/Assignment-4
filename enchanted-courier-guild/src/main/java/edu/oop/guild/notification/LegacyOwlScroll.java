@@ -4,7 +4,7 @@ public class LegacyOwlScroll {
 
 	public String dispatchScroll(String realm, String message) {
 	
-		if (realm == null || message == null) {
+		if (realm == null || realm.isBlank() || message == null || message.isBlank()) {
 			throw new IllegalArgumentException();
 		}
 		
