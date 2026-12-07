@@ -3,6 +3,7 @@ package edu.oop.guild.log;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import java.util.Objects;
 
 public class GuildLog {
 
@@ -18,14 +19,14 @@ public class GuildLog {
 	private final List<String> entries = new ArrayList<>(); 
 	
 	public void record(String entry) {
-		if (entry == null) {
-			throw new NullPointerException();
-		}
+		
+		Objects.requireNonNull(entry);
 		
 		entries.add(entry);
 	}
 	
 	public List<String> entries() {
+		
 		return Collections.unmodifiableList(entries); // prevents external modifications	
 	}
 
