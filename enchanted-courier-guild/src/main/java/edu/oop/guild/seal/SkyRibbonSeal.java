@@ -4,8 +4,12 @@ public class SkyRibbonSeal implements PackageSeal {
 
 	@Override
 	public String apply(String label) {
-		if (label == null || label == "") { // reject NULL labels
+		if (label == null) { // reject NULL labels
 			throw new NullPointerException();
+		}
+		
+		if (label.isBlank()) {
+			throw new IllegalArgumentException();
 		}
 		
 		return "☁ " + label + " ☁"; // sky label + label name
