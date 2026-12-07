@@ -14,9 +14,9 @@ public class DeliveryPlanner {
 
 	// RealmFactoryProvider, selects the factory needed for delivery
 	
-	private RealmFactory factory;
-	private DeliveryCostStrategy deliveryCostStrategy;
-	private GuildLog log = GuildLog.getInstance();
+	private final RealmFactory factory;
+	private final DeliveryCostStrategy deliveryCostStrategy;
+	private final GuildLog log;
 	
 	public DeliveryPlanner(RealmFactory factory, DeliveryCostStrategy deliveryCostStrategy, GuildLog log) {
 		
