@@ -4,7 +4,7 @@ public class SkyRibbonSeal implements PackageSeal {
 
 	@Override
 	public String apply(String label) {
-		if (label == null) { // reject NULL labels
+		if (label == null || label == "") { // reject NULL labels
 			throw new NullPointerException();
 		}
 		
