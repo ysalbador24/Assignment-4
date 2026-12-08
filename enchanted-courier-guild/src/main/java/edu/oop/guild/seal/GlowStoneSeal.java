@@ -8,10 +8,6 @@ public class GlowStoneSeal implements PackageSeal {
 			throw new NullPointerException();
 		}
 		
-		if (label.isBlank()) {
-			throw new IllegalArgumentException();
-		}
-		
 		return "◆ " + label + " ◆";
 	}
 

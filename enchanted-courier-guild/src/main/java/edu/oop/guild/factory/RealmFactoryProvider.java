@@ -1,22 +1,18 @@
 package edu.oop.guild.factory;
 
+import java.util.Objects;
+
 import edu.oop.guild.model.RealmType;
 
 public class RealmFactoryProvider {
 
 	public RealmFactory forRealm(RealmType realmType) {
 		
-		RealmFactory skyFactory = new SkyRealmFactory();
-		RealmFactory undergroundFactory = new UndergroundRealmFactory();
+		Objects.requireNonNull(realmType); // reject a missing realm
 		
-		switch (realmType) {
-			case SKY:
-				return skyFactory;
-			case UNDERGROUND:
-				return undergroundFactory;
-			default:
-				throw new IllegalArgumentException();
-			
+		if (realmType == RealmType.SKY) {
+			return new SkyRealmFactory();
 		}
+		return new UndergroundRealmFactory();
 	}
 }
